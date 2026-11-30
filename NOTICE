@@ -5,7 +5,7 @@ tablekit/sets.py, tablekit/vector.py: dfply, GPL-3.0, https://github.com/kieferk
 tablekit/correlation.py: pingouin, GPL-3.0, https://github.com/raphaelvallat/pingouin at e74eaa3^ and cfaa5db.
 tablekit/returns.py: alphalens-reloaded, Apache-2.0, https://github.com/stefan-jansen/alphalens-reloaded at 72e664c.
 
-Changes: pipe and symbolic decorators removed, helper functions inlined, docstrings trimmed,
-the multiple-comparison correction in rcorr limited to Bonferroni and Holm.
+Changes: pipe and symbolic decorators removed, docstrings trimmed. pairwise_pvalues is the p-value half
+of rcorr, with the correction limited to Bonferroni and Holm.
 multicomp.py, the tests and the daily_returns/daily_positions split of create_pyfolio_input are new;
 the pandas calls in the excerpted functions are otherwise unchanged.
