@@ -1,8 +1,9 @@
 tablekit is a small demo library assembled from functions of three open-source projects.
-Licensed under GPL-3.0 (see LICENSE).
+Licensed under GPL-3.0 (see LICENSE). tablekit/returns.py derives from alphalens-reloaded,
+Copyright 2017 Quantopian, Inc., under Apache-2.0 (see LICENSE-APACHE-2.0).
 
 tablekit/sets.py, tablekit/vector.py: dfply, GPL-3.0, https://github.com/kieferk/dfply at 6a858f0.
-tablekit/correlation.py: pingouin, GPL-3.0, https://github.com/raphaelvallat/pingouin at e74eaa3^ and cfaa5db.
+tablekit/correlation.py: pingouin, GPL-3.0, https://github.com/raphaelvallat/pingouin at the parent of e74eaa3 and cfaa5db.
 tablekit/returns.py: alphalens-reloaded, Apache-2.0, https://github.com/stefan-jansen/alphalens-reloaded at 72e664c.
 
 Changes: pipe and symbolic decorators removed, docstrings trimmed. pairwise_pvalues is the p-value half
